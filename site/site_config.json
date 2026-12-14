@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "tenantId": "273f68f4-f0cf-4736-9c9a-611c94243730",
+  "templateId": "midwest_heartland",
+  "siteName": "Lakeview Middle School PTSA",
+  "tagline": "The Lakeview PTSA backs students through the middle school years: we run the after-school homework club, fund the robotics and drama programs, organize the 8th grade send-off, and give parents and teachers one place to plan, volunteer and stay informed.",
+  "brand": {
+    "primaryColor": "#1e3a8a",
+    "secondaryColor": "#c0c7d1",
+    "fontHeading": "Poppins",
+    "fontBody": "Inter"
+  },
+  "contact": {
+    "email": "support+e2e-mxml48bn-lakeview@pta-ai.org",
+    "phone": "6085550188",
+    "address": "2700 Monona Drive, Madison, WI 53716"
+  },
+  "pages": [
+    {
+      "slug": "home",
+      "title": "Home",
+      "blocks": [
+        {
+          "id": "hero",
+          "type": "hero",
+          "heading": "Lakeview Middle School PTSA",
+          "body": "The Lakeview PTSA backs students through the middle school years: we run the after-school homework club, fund the robotics and drama programs, organize the 8th grade send-off, and give parents and teachers one place to plan, volunteer and stay informed."
+        }
+      ]
+    },
+    {
+      "slug": "about",
+      "title": "About",
+      "blocks": [
+        {
+          "id": "about",
+          "type": "section",
+          "heading": "About Us",
+          "body": "Lakeview Middle School PTSA at E2E Live Lakeview Middle School The Lakeview PTSA backs students through the middle school years: we run the after-school homework club, fund the robotics and drama programs, organize the 8th grade send-off, and give parents and teachers one place to plan, volunteer and stay informed."
+        }
+      ]
+    },
+    {
+      "slug": "contact",
+      "title": "Contact",
+      "blocks": [
+        {
+          "id": "contact",
+          "type": "cta",
+          "heading": "Contact",
+          "body": "Reach out for support and questions. Address: 2700 Monona Drive, Madison, WI 53716. Phone: 6085550188.",
+          "ctaText": "Email Us",
+          "ctaHref": "mailto:support+e2e-mxml48bn-lakeview@pta-ai.org"
+        }
+      ]
+    },
+    {
+      "slug": "privacy",
+      "title": "Privacy",
+      "blocks": [
+        {
+          "id": "privacy",
+          "type": "section",
+          "heading": "Privacy",
+          "body": "We respect your privacy and protect your information."
+        }
+      ]
+    },
+    {
+      "slug": "connect",
+      "title": "Connect",
+      "blocks": [
+        {
+          "id": "connect",
+          "type": "section",
+          "heading": "Follow Us",
+          "body": "Stay connected: https://facebook.com/lakeviewptsa-e2e, https://instagram.com/lakeviewptsa_e2e, https://x.com/lakeviewptsa_e2e"
+        }
+      ]
+    }
+  ]
+}
