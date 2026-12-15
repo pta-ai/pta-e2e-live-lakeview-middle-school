@@ -3,9 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us | Lakeview Middle School PTSA</title>
-    <meta name="description" content="About the Lakeview Middle School PTSA at E2E Live Lakeview Middle School.">
-    <meta name="theme-color" content="#1e3a8a">
+    <title>About | Lakeview Middle School PTSA</title>
+    <meta name="description" content="The Lakeview PTSA backs students through the middle school years: we run the after-school homework club, fund the robotics and drama programs, organize the 8th grade send-off, and give parents and teachers one place to plan, volunteer and stay informed.">
+    <meta property="og:image" content="assets/Lakeview-PTSA-logo.png">
+    <link rel="icon" href="assets/Lakeview-PTSA-logo.png" type="image/png">
+    <link rel="stylesheet" href="fonts/fonts.css">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -15,26 +17,27 @@
         <div class="container">
             <div class="logo">
                 <a href="index.html" aria-label="Lakeview Middle School PTSA home">
-                    <span class="logo-text">Lakeview <span class="accent">PTSA</span><span class="logo-sub">Lakeview Lakers &middot; E2E Live Lakeview Middle School</span></span>
+                    <img src="assets/Lakeview-PTSA-logo.png" alt="Lakeview Middle School PTSA logo" class="logo-img" width="48" height="48">
+                    <span class="logo-text">Lakeview <span class="accent">PTSA</span></span>
                 </a>
             </div>
             <nav id="primary-navigation" class="site-nav" aria-label="Main">
                 <ul>
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about.html" class="current-page" aria-current="page">About</a></li>
-                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="connect.html">Connect</a></li>
                     <li><a href="privacy.html">Privacy</a></li>
-                    <li><a href="connect.html" class="btn btn-secondary">Connect</a></li>
+                    <li><a href="contact.html" class="btn btn-secondary">Contact</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
     <main id="main-content">
-        <header class="page-header" style="background-image: url('assets/board-hero.png');">
+        <header class="page-header" style="background-image: url('assets/about-hero.png');">
             <div class="container">
                 <h1>About Us</h1>
-                <p>Lakeview Middle School PTSA at E2E Live Lakeview Middle School</p>
+                <p>The parent-teacher-student association of E2E Live Lakeview Middle School.</p>
             </div>
         </header>
 
@@ -43,12 +46,12 @@
                 <div class="feature-row">
                     <div class="feature-content">
                         <span class="eyebrow">Our Mission</span>
-                        <h2>Backing Students Through the Middle School Years</h2>
+                        <h2>Lakeview Middle School PTSA</h2>
+                        <p>The Lakeview Middle School PTSA serves the families, teachers and students of E2E Live Lakeview Middle School in Madison, Wisconsin.</p>
                         <p>The Lakeview PTSA backs students through the middle school years: we run the after-school homework club, fund the robotics and drama programs, organize the 8th grade send-off, and give parents and teachers one place to plan, volunteer and stay informed.</p>
-                        <p>We are the parent, teacher and student association for E2E Live Lakeview Middle School in Madison, Wisconsin, home of the Lakeview Lakers.</p>
                     </div>
                     <div class="feature-image">
-                        <img src="assets/garden.png" alt="Families volunteering together outdoors" loading="lazy">
+                        <img src="assets/Winter-Drama-Showcase.png" alt="Lakeview students performing at the Winter Drama Showcase" width="480" height="480" loading="lazy">
                     </div>
                 </div>
             </div>
@@ -56,70 +59,106 @@
 
         <section class="section-padding bg-light">
             <div class="container">
-                <div class="text-center" style="max-width: 700px; margin: 0 auto 3rem;">
+                <div class="text-center section-intro">
                     <h2>Our School at a Glance</h2>
+                    <p>E2E Live Lakeview Middle School, 2700 Monona Drive, Madison, WI 53716</p>
                 </div>
-                <div class="grid-3">
-                    <div class="mission-card card"><div class="icon-box" aria-hidden="true">🏫</div><h3>E2E Live Lakeview Middle School</h3><p>A middle school serving 812 students.</p></div>
-                    <div class="mission-card card"><div class="icon-box" aria-hidden="true">🌊</div><h3>Lakeview Lakers</h3><p>Our mascot and the name our students, families and staff rally behind.</p></div>
-                    <div class="mission-card card"><div class="icon-box" aria-hidden="true">🤝</div><h3>Principal Marcus Lindqvist</h3><p>Reach the principal at <a href="mailto:support+e2e-mxml48bn-lakeview-principal@pta-ai.org">support+e2e-mxml48bn-lakeview-principal@pta-ai.org</a>.</p></div>
+                <div class="board-grid">
+                    <div class="board-card">
+                        <span class="board-role">School level</span>
+                        <p class="stat-number">Middle</p>
+                        <p class="board-bio">A middle school community</p>
+                    </div>
+                    <div class="board-card">
+                        <span class="board-role">Enrollment</span>
+                        <p class="stat-number">812</p>
+                        <p class="board-bio">Students we support</p>
+                    </div>
+                    <div class="board-card">
+                        <span class="board-role">Mascot</span>
+                        <p class="stat-number">Lakers</p>
+                        <p class="board-bio">Go Lakeview Lakers!</p>
+                    </div>
+                    <div class="board-card">
+                        <span class="board-role">Principal</span>
+                        <h3>Marcus Lindqvist</h3>
+                        <p class="board-bio"><a href="mailto:support+e2e-mxml48bn-lakeview-principal@pta-ai.org">support+e2e-mxml48bn-lakeview-principal@pta-ai.org</a></p>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <section class="section-padding">
+        <section class="section-padding" id="volunteer">
             <div class="container">
-                <div class="text-center" style="margin-bottom: 3rem;">
-                    <h2>Frequently Asked Questions</h2>
-                    <p>Common questions from Lakeview Lakers families.</p>
+                <div class="feature-row reversed">
+                    <div class="feature-image">
+                        <img src="assets/Robotics-team-regionals.png" alt="Lakeview robotics team competing at regionals" width="480" height="480" loading="lazy">
+                    </div>
+                    <div class="feature-content">
+                        <span class="eyebrow">Volunteer Roles</span>
+                        <h2>Find Your Place</h2>
+                        <p>Our volunteers keep the homework club, clubs, arts and events running. Pick a role that fits your time, then <a href="contact.html">contact us</a> to sign up.</p>
+                    </div>
                 </div>
-                <div class="accordion">
-                    <details class="accordion-item">
-                        <summary>What does the PTSA do?</summary>
-                        <p>We run the after-school homework club, fund the robotics and drama programs, organize the 8th grade send-off, and give parents and teachers one place to plan, volunteer and stay informed.</p>
-                    </details>
-                    <details class="accordion-item">
-                        <summary>Who can get involved?</summary>
-                        <p>The PTSA is for parents, guardians, teachers and staff of E2E Live Lakeview Middle School. Get in touch and we will help you find a way to help.</p>
-                    </details>
-                    <details class="accordion-item">
-                        <summary>How do I reach the PTSA?</summary>
-                        <p>Email <a href="mailto:support+e2e-mxml48bn-lakeview@pta-ai.org">support+e2e-mxml48bn-lakeview@pta-ai.org</a>, call <a href="tel:+16085550188">(608) 555-0188</a>, or see the <a href="contact.html">Contact page</a>.</p>
-                    </details>
+                <div class="board-grid">
+                    <div class="board-card">
+                        <span class="board-role">Academics</span>
+                        <h3>Homework club helper</h3>
+                        <p class="board-bio">About 4 hours a month</p>
+                    </div>
+                    <div class="board-card">
+                        <span class="board-role">Clubs</span>
+                        <h3>Robotics snack coordinator</h3>
+                        <p class="board-bio">About 2 hours a month</p>
+                    </div>
+                    <div class="board-card">
+                        <span class="board-role">Arts</span>
+                        <h3>Drama set builder</h3>
+                        <p class="board-bio">About 6 hours a month</p>
+                    </div>
+                    <div class="board-card">
+                        <span class="board-role">Events</span>
+                        <h3>8th grade send-off lead</h3>
+                        <p class="board-bio">About 5 hours a month</p>
+                    </div>
                 </div>
             </div>
         </section>
 
         <section class="section-padding bg-cream text-center">
             <div class="container">
-                <h2>Lend a Hand This Year</h2>
-                <p style="max-width: 600px; margin: 0 auto 2rem;">A few hours a semester makes a real difference for Lakeview Lakers students.</p>
-                <a href="contact.html" class="btn btn-secondary btn-large">Contact Us</a>
+                <h2>Official Documents</h2>
+                <p>Transparency is key to how we operate.</p>
+                <div class="btn-row">
+                    <a href="assets/PTSA-Bylaws-2025.pdf" class="btn btn-outline">PTSA Bylaws 2025 (PDF)</a>
+                    <a href="assets/Volunteer-roles.csv" class="btn btn-outline">Volunteer Roles (CSV)</a>
+                </div>
             </div>
         </section>
+
     </main>
 
     <footer class="site-footer">
         <div class="container">
             <div class="grid-3" style="align-items: start;">
-                <div>
+                <div class="footer-contact">
                     <h2 class="footer-heading">Lakeview Middle School PTSA</h2>
-                    <p>E2E Live Lakeview Middle School<br>2700 Monona Drive, Madison, WI 53716</p>
-                    <p><a href="mailto:support+e2e-mxml48bn-lakeview@pta-ai.org">support+e2e-mxml48bn-lakeview@pta-ai.org</a><br><a href="tel:+16085550188">(608) 555-0188</a></p>
+                    <p>E2E Live Lakeview Middle School<br>2700 Monona Drive<br>Madison, WI 53716</p>
+                    <p><a href="tel:+16085550188">(608) 555-0188</a><br><a href="mailto:support+e2e-mxml48bn-lakeview@pta-ai.org">support+e2e-mxml48bn-lakeview@pta-ai.org</a></p>
                 </div>
                 <div>
                     <h2 class="footer-heading">Quick Links</h2>
                     <ul class="footer-links">
                         <li><a href="index.html">Home</a></li>
                         <li><a href="about.html">About</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                        <li><a href="privacy.html">Privacy</a></li>
                         <li><a href="connect.html">Connect</a></li>
+                        <li><a href="privacy.html">Privacy</a></li>
+                        <li><a href="contact.html">Contact</a></li>
                     </ul>
                 </div>
                 <div>
                     <h2 class="footer-heading">Connect</h2>
-                    <p>Follow the Lakeview Lakers PTSA on social media.</p>
+                    <p>Follow the Lakeview Lakers PTSA for news, volunteer calls and photos.</p>
                     <div class="social-links">
                         <a href="https://facebook.com/lakeviewptsa-e2e" rel="noopener">Facebook</a>
                         <a href="https://instagram.com/lakeviewptsa_e2e" rel="noopener">Instagram</a>
@@ -128,7 +167,7 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 Lakeview Middle School PTSA, E2E Live Lakeview Middle School, Wisconsin. All rights reserved. &middot; <a href="privacy.html">Privacy</a></p>
+                <p>&copy; 2026 Lakeview Middle School PTSA, E2E Live Lakeview Middle School, Wisconsin. All rights reserved.</p>
             </div>
         </div>
     </footer>

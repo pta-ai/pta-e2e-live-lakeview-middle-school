@@ -7,8 +7,8 @@
   "brand": {
     "primaryColor": "#1e3a8a",
     "secondaryColor": "#c0c7d1",
-    "fontHeading": "Poppins",
-    "fontBody": "Inter"
+    "fontHeading": "Merriweather",
+    "fontBody": "Open Sans"
   },
   "contact": {
     "email": "support+e2e-mxml48bn-lakeview@pta-ai.org",
